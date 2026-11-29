@@ -16,7 +16,7 @@ export default function App() {
   return (
     <div className="dashboard">
       <aside className="sidebar">
-        <h2 className="brand">Your Dashboard</h2>
+        <h2 className="brand">Your are Dashboard</h2>
         <nav>
           <a className="active" href="/">Overview</a>
           <a href="/">Projects</a>
